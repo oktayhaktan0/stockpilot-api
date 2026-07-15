@@ -1,0 +1,23 @@
+name: Bug report
+description: Report reproducible API behavior that does not work as expected.
+title: "[Bug]: "
+labels: [bug, triage]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the request, expected response, actual response and reproduction steps. Remove secrets.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include Python, PostgreSQL and deployment versions.
